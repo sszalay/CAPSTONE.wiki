@@ -2,6 +2,8 @@
 
 ## about:
 
+## topic ideas:
+
 ## literature review:
 
 ## methodology:
