@@ -1,2 +1,2 @@
 hi :D 
-[<- back to home](url)
+[<- back to home](https://github.com/sszalay/CAPSTONE/wiki)
