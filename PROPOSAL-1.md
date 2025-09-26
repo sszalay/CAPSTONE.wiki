@@ -4,7 +4,7 @@
 
 ## diagram:
 
-<img width="960" height="720" alt="Untitled drawing (1)" src="https://github.com/user-attachments/assets/1fcec85a-b3e1-425a-ace1-2a1dbaabde34" />
+<img width="793" height="592" alt="Untitled drawing (1)" src="https://github.com/user-attachments/assets/13001d82-a58e-4f69-b545-90613b520ac1" />
 
 ## problem statement:
 
