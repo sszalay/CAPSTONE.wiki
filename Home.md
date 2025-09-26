@@ -1,3 +1,3 @@
-# Welcome to sszalay's Capstone wiki!
+# welcome to sszalay's capstone wiki!
 
 
