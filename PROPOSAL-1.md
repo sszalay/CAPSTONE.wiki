@@ -1,9 +1,9 @@
 ### [<- back to home](Home)
 ***
-# topic selection:
+# project proposal 1:
 
 ## problem statement:
 
 ## scope:
 
-## refrences:
+## references:
