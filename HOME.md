@@ -4,9 +4,9 @@
 To be determined after project proposal is complete.
 
 ## topic ideas:
-[PROPOSAL 1](PROPOSAL-1)
+* [PROPOSAL 1](PROPOSAL-1)
 
-[PROPOSAL 2](PROPOSAL-2)
+* [PROPOSAL 2](PROPOSAL-2)
 ## literature review:
 
 ## methodology:
