@@ -24,3 +24,5 @@ Learning about these challenges is essential, and that is exactly the goal with 
 ## references:
 
 Vakulov, Alex. “Cybersecurity Threats to Modern Cars: How Hackers Are Taking Control.” Forbes, 25 Jan. 2025, [www.forbes.com/sites/alexvakulov/2025/01/25/cybersecurity-threats-to-modern-cars-how-hackers-are-taking-control/](http://www.forbes.com/sites/alexvakulov/2025/01/25/cybersecurity-threats-to-modern-cars-how-hackers-are-taking-control/).
+
+Santos, Rui, and Sara Santos. “ESP32 Remote-Controlled Wi-Fi Car Robot (Arduino IDE).” Random Nerd Tutorials, 27 Sept. 2025 (or most recent update), RandomNerdTutorials.com, https://randomnerdtutorials.com/esp32-wi-fi-car-robot-arduino
