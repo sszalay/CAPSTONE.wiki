@@ -13,3 +13,5 @@ The rapid growth of the Internet of Things (IoT) has brought new levels of conne
 ## scope:
 
 ## references:
+
+Vakulov, Alex. “Cybersecurity Threats to Modern Cars: How Hackers Are Taking Control.” Forbes, 25 Jan. 2025, [www.forbes.com/sites/alexvakulov/2025/01/25/cybersecurity-threats-to-modern-cars-how-hackers-are-taking-control/](http://www.forbes.com/sites/alexvakulov/2025/01/25/cybersecurity-threats-to-modern-cars-how-hackers-are-taking-control/).
