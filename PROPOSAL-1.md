@@ -18,6 +18,7 @@ Learning about these challenges is essential, and that is exactly the goal with 
 
 * Host a simple web server on an ESP microchip
 * Connected the microchip to a battery, and motors on a breadboard
+* 3D printed chassis
 * Remote control the car via the web server
 
 ## references:
