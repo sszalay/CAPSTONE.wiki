@@ -16,6 +16,10 @@ Learning about these challenges is essential, and that is exactly the goal with 
 
 ## scope:
 
+* Host a simple web server on an ESP microchip
+* Connected the microchip to a battery, and motors on a breadboard
+* Remote control the car via the web server
+
 ## references:
 
 Vakulov, Alex. “Cybersecurity Threats to Modern Cars: How Hackers Are Taking Control.” Forbes, 25 Jan. 2025, [www.forbes.com/sites/alexvakulov/2025/01/25/cybersecurity-threats-to-modern-cars-how-hackers-are-taking-control/](http://www.forbes.com/sites/alexvakulov/2025/01/25/cybersecurity-threats-to-modern-cars-how-hackers-are-taking-control/).
