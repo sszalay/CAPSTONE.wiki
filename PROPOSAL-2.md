@@ -8,8 +8,15 @@ The increasing popularity of smart home devices such as LIFX smart lights highli
 
 ## proposed solution:
 
-To explore these issues, this project will build a secure, demonstrable testbed where a small web server (running on a Raspberry Pi or VM) provides an authenticated interface—via both a web UI and REST API—for controlling lights on a local LAN and, optionally, through the LIFX HTTP API. The setup will allow for hands-on analysis of network traffic, authentication, and firmware/update behaviors to identify vulnerabilities and test mitigation strategies. Tools such as TLS, token-based authentication, logging, and Wireshark will be employed alongside controlled proof-of-concept attacks like replay, spoofing, or exposed API exploitation in an isolated lab environment. The project will produce a threat model, hardening recommendations—including secure authentication, network segmentation, rate limiting, and safe firmware practices—and deliverables such as the web UI + API demo, a technical report of findings, and a short presentation with practical security guidance for both users and vendors.
+To explore and learn more about IoT cybersecurity, This project focuses on building a secure testbed for LIFX smart lights, where a small web server allows an authenticated user to turn the lights on and off, change colors, and adjust effects through a simple web interface and REST API. While enabling this core functionality, the project also examines IoT cybersecurity by analyzing network traffic, authentication, and firmware/update behaviors to identify potential vulnerabilities. Running on an isolated test environment such as a Raspberry Pi or VM, the system will incorporate safeguards like TLS, token-based authentication, and logging, while tools like Wireshark will support traffic monitoring and controlled proof-of-concept attacks. The outcome will include both a functional demo of secure smart light control and a set of threat models, mitigation strategies, and practical recommendations for strengthening the security of IoT devices.
+
 
 ## scope:
 
 ## references:
+
+https://github.com/jsiegenthaler/hueget 
+
+https://circuitdigest.com/microcontroller-projects/building-diy-led-webserver-with-esp32?utm_source=chatgpt.com
+
+https://www.youtube.com/watch?v=eidD14dXW8s
