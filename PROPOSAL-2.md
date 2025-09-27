@@ -4,6 +4,8 @@
 
 ## problem statement:
 
+## proposed solution:
+
 ## scope:
 
 ## references:
