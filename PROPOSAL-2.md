@@ -8,10 +8,12 @@ The increasing popularity of smart home devices such as LIFX smart lights highli
 
 ## proposed solution:
 
-To explore and learn more about IoT cybersecurity, This project focuses on building a secure testbed for LIFX smart lights, where a small web server allows an authenticated user to turn the lights on and off, change colors, and adjust effects through a simple web interface and REST API. While enabling this core functionality, the project also examines IoT cybersecurity by analyzing network traffic, authentication, and firmware/update behaviors to identify potential vulnerabilities. Running on an isolated test environment such as a Raspberry Pi or VM, the system will incorporate safeguards like TLS, token-based authentication, and logging, while tools like Wireshark will support traffic monitoring and controlled proof-of-concept attacks. The outcome will include both a functional demo of secure smart light control and a set of threat models, mitigation strategies, and practical recommendations for strengthening the security of IoT devices.
-
+Learning about these challenges is essential, and that is exactly the goal with this project. Access to a web server running off of an ESP microchip. Will allow the user to control a LIFX or Philips HUE smart bulb. mall scale way to explore how IoT systems can be secured. This project provides an easy to access platform for studying IoT cybersecurity while highlighting the broader need for more secure connected devices.
 
 ## scope:
+
+* ESP microchip running a simple web server
+* By using the web server the user can control the smart bulb
 
 ## references:
 
