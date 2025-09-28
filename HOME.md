@@ -9,7 +9,7 @@ To be determined after project proposal is complete.
 * [PROPOSAL 2](PROPOSAL-2)
 ## literature review:
 
-* [literature review](literature-review)
+* [LITERATURE REVIEW](literature-review)
 
 ## methodology:
 
