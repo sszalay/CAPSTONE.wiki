@@ -1,7 +1,7 @@
 # welcome to sszalay's capstone wiki!
 
 ## about:
-To be determined after project proposal is complete.
+TBD
 
 ## topic ideas:
 * [PROPOSAL 1](PROPOSAL-1)
