@@ -19,6 +19,6 @@ Learning about these challenges is essential, and that is exactly the goal with 
 
 Siegenthaler, J. hueget: A Simple API to Control Philips Hue Lamps with HTTP GET Requests. GitHub, 2025, [https://github.com/jsiegenthaler/hueget](https://github.com/jsiegenthaler/hueget?utm_source=chatgpt.com)
 
-Barik, Prathamesh. "Building an LED Webserver with ESP32: A Step-by-Step Tutorial." Circuit Digest, 15 Mar. 2023, [https://circuitdigest.com/microcontroller-projects/building-diy-led-webserver-with-esp32](https://circuitdigest.com/microcontroller-projects/building-diy-led-webserver-with-esp32?utm_source=chatgpt.com)
+Barik, Prathamesh. "Building an LED Webserver with ESP32: A Step-by-Step Tutorial." Circuit Digest, 15 Mar. 2023, [https://circuitdigest.com/microcontroller-projects/building-diy-led-webserver-with-esp32](https://circuitdigest.com/microcontroller-projects/building-diy-led-webserver-with-esp32)
 
 "IoT Home Automation Project Tutorial." YouTube, uploaded by Circuit Digest, 15 Mar. 2023, [https://www.youtube.com/watch?v=eidD14dXW8s](https://www.youtube.com/watch?v=eidD14dXW8s&utm_source=chatgpt.com)
