@@ -1,7 +1,7 @@
 # welcome to sszalay's capstone wiki!
 
 ## about:
-TBD
+* see [PROPOSAL 1](PROPOSAL-1) for information about the project details and objective.
 
 ## topic ideas:
 * [PROPOSAL 1](PROPOSAL-1)
