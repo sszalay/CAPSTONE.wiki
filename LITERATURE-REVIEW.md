@@ -4,7 +4,7 @@
 
 These a few of the many projects that I have found. While they all cover that same similar problem, none of them are doing it for the express purpose of learning about IoT, and cybersecurity.
 
-Santos and Santos[1] present a detailed project on creating an ESP32-based remote-controlled Wi-Fi car robot using the Arduino IDE. Their tutorial provides step-by-step instructions on hardware assembly, motor control, and setting up the wireless interface.
+Santos and Santos [1] present a detailed project on creating an ESP32-based remote-controlled Wi-Fi car robot using the Arduino IDE. Their tutorial provides step-by-step instructions on hardware assembly, motor control, and setting up the wireless interface.
 
 ## references:
 
