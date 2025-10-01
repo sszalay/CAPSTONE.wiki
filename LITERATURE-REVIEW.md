@@ -2,7 +2,7 @@
 ***
 # literature review:
 
-hi
+These a few of the many projects that I have found. While they all cover that same similar problem, none of them are doing it for the express purpose of learning about IoT, and cybersecurity.
 
 ## references:
 
