@@ -10,6 +10,8 @@ SriTu Hobby [2] offers another tutorial on building a two-wheel drive Wi-Fi car 
 
 The ESP32IO [3] project is a concise guide on the same project idea (controlling a car via web browser using an ESP32). This tutorial shows the simplicity of using web interfaces for direct IoT control. This project is another useful guide on how I might complete a similar project. 
 
+While, all of these projects and tutorials are helpful for designing, and building the major physical aspect of my project. None of the resources delve into the IoT cybersecurity side of things, or built the car for the purpose of learning more about IoT in cybersecurity.
+
 ## references:
 
 1. Santos, Rui, and Sara Santos. “ESP32 Remote-Controlled Wi-Fi Car Robot (Arduino IDE).” Random Nerd Tutorials, 27 Sept. 2025 (or most recent update), RandomNerdTutorials.com, https://randomnerdtutorials.com/esp32-wi-fi-car-robot-arduino
