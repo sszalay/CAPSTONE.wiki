@@ -8,6 +8,8 @@ The Santos' [1] present a detailed project on creating an ESP32-based remote-con
 
 SriTu Hobby [2] offers another tutorial on building a two-wheel drive Wi-Fi car using ESP32 and the Blynk platform. This project is more focused on app-based control and on usability by mobile devices, which makes it more user-friendly.
 
+The ESP32IO [3] project is a concise guide on the same project idea (controlling a car via web browser using an ESP32). This tutorial shows the simplicity of using web interfaces for direct IoT control. This project is another useful guide on how I might complete a similar project. 
+
 ## references:
 
 1. Santos, Rui, and Sara Santos. “ESP32 Remote-Controlled Wi-Fi Car Robot (Arduino IDE).” Random Nerd Tutorials, 27 Sept. 2025 (or most recent update), RandomNerdTutorials.com, https://randomnerdtutorials.com/esp32-wi-fi-car-robot-arduino
