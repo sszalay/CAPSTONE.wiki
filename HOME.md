@@ -1,5 +1,7 @@
 # welcome to sszalay's capstone wiki!
 
+# Iot Car
+
 ## about:
 * see [PROPOSAL 1](PROPOSAL-1) for information about the project details and objective.
 
