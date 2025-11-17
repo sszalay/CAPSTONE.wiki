@@ -11,3 +11,10 @@ This is what I will be using to program onto the ESP32 microchip.
 2. Chrome Remote Desktop
 
 This isn't a necessary piece of software. But it could be used to access the web server on my phone by using Chrome Remote Desktop through my laptop.
+
+```
+- what ports 
+- schematic of connections
+- go more in depth
+- link: https://www.donskytech.com/esp32-robot-car-using-websockets/
+```
