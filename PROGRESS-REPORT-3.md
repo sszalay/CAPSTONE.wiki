@@ -12,10 +12,10 @@ This is what I will be using to program onto the ESP32 microchip.
 
 This isn't a necessary piece of software. But it could be used to access the web server on my phone by using Chrome Remote Desktop through my laptop.
 
-TODO
+TODO:
 ```
 - what ports 
 - schematic of connections
 - go more in depth
-- link: https://www.donskytech.com/esp32-robot-car-using-websockets/
 ```
+https://www.donskytech.com/esp32-robot-car-using-websockets/
