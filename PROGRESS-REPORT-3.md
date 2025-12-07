@@ -26,5 +26,7 @@ COM & LPT are the ports on that should be visible after the driver is installed,
 
 ## schematic:
 
+This schematic shows the connections between the bridge, motors, battery, and ESP32.
+
 <img width="755" height="706" alt="image" src="https://github.com/user-attachments/assets/c6994e56-10dd-40b7-8303-c70b3da19c70" />
 
