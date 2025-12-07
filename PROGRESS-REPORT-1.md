@@ -16,6 +16,10 @@ This is a bundle of a few essential parts that are needed to build the car. The 
 
 #### 3. Bridge
 
+The bridge is a device that lets allows us to drive two DC motors simultaneously. It will be connected to battery power, both of the motors, and the ESP32. "Bridging the gap" between each of the parts.
+
+#### 4. Ceramic Capacitors
+
  
 
 ## shopping list:
