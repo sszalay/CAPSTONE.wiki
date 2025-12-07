@@ -10,3 +10,6 @@ TODO:
 - see how the device performs
 - write here the findings
 ```
+
+https://www.youtube.com/watch?v=nCUO8rNyQI8
+
