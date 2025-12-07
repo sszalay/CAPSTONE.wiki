@@ -8,7 +8,7 @@ Research and list equipment and their price needed to build the project, and des
 
 ## network design
 
-Outline and Diagram how the network will work as there is a Web server running off of the microchip.
+List and describe each element that is involved with the network. Create a simple network diagram to show how each element will interact with each other.
 
 ## software
 
