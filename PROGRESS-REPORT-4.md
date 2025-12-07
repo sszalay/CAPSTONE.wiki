@@ -8,6 +8,11 @@ For this progress report I compiled together, and described the steps for the te
 
 ##### 1. Power
 
+This test is make sure that the ESP32 receives power and works as intended.
+
+* Connect the ESP32 to power bank
+* Verify that the ESP32 boots correctly (watch for LEDs)
+
 ##### 2. Motor Driver
 
 ##### 3. Motor
