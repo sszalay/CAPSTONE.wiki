@@ -10,7 +10,7 @@ This is the IDE that will be used to write all of the code needed for this proje
 
 #### Websocket:
 
-[Description](PROGRESS-REPORT-2)
+Websocket is a tool we need to run along side the web server in order for smooth, convenient, and uninterrupted control. Websocket allows for real-time updates. For example, if the user drives forward the car will immediately go forward. Without Websocket the web server would need to refresh in order for this update to go through.
 
 #### DIYables ESP32 WebServer:
 
