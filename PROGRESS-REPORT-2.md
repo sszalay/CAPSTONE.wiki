@@ -10,7 +10,7 @@ On the car is an ESP32 microchip which will be hosting both the web server, and 
 
 #### Websocket:
 
-Websocket is a tool we need to run along side the web server in order for smooth, convenient, and un interrupted control. Websocket allows for real-time updates. For example, if the user drives forward the car will immediately go forward. Without Websocket the web server would need to refresh in order for this update to go through.
+Websocket is a tool we need to run along side the web server in order for smooth, convenient, and uninterrupted control. Websocket allows for real-time updates. For example, if the user drives forward the car will immediately go forward. Without Websocket the web server would need to refresh in order for this update to go through.
 
 #### Connecting to the Car:
 
