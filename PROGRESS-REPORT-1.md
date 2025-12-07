@@ -32,7 +32,7 @@ These are simply wires that we can use to connect the bridge and the ESP32 toget
 
 #### 7. Breadboard
 
-
+dsf
 
 ## shopping list:
 
