@@ -4,7 +4,11 @@
 
 For this progress report I researched and compiled a list of the possible equipment that is needed to build my project.
 
-## equipment:
+## equpiment:
+
+### ESP32 Microchip:
+
+## shopping list:
 
 | Item  | Price  |
 |---|---|
