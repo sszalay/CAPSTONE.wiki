@@ -23,6 +23,4 @@ https://www.donskytech.com/esp32-robot-car-using-websockets/
 
 schematic examples:
 
-<img width="1516" height="1042" alt="image" src="https://github.com/user-attachments/assets/a37aefae-b6ad-4035-b691-375c55b58ef3" />
 
-<img width="2413" height="1350" alt="image" src="https://github.com/user-attachments/assets/b6a9e7ea-2ccc-45fb-a61d-6a5d4a917830" />
