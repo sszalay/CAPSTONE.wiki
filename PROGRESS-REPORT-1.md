@@ -6,7 +6,7 @@ For this progress report I researched and compiled a list of the possible equipm
 
 ## equpiment:
 
-### ESP32 Microchip:
+#### ESP32 Microchip:
 
 ## shopping list:
 
