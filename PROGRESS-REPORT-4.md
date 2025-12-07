@@ -32,6 +32,7 @@ This test is to ensure that the wheels move correctly.
 ***
 
 #### Network Tests
+***
 
 ##### 1. WiFi Connection
 
@@ -39,13 +40,19 @@ This test is to ensure that the wheels move correctly.
 
 ##### 3. Latency Test
 
+***
+
 #### Software Tests
+***
 
 ##### 1. Button
 
 ##### 2. Command Parsing
 
+***
+
 #### Final Tests
+***
 
 ##### 1. Full Control
 
