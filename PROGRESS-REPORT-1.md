@@ -2,7 +2,7 @@
 ***
 # progress report 1:
 
-For this progress report I researched and compiled a list of the equipment needed to build my project.
+For this progress report I researched and compiled a list of the possible equipment that is needed to build my project.
 
 ## equipment:
 
