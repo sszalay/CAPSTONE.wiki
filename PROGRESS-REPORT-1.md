@@ -6,7 +6,19 @@ For this progress report I researched and compiled a list of the equipment neede
 
 ## equipment:
 
-[Microchip](https://www.amazon.com/dp/B084KWNMM4?tag=makeradvisor-20&linkCode=ogi&th=1)
+| Item  | Price  |
+|---|---|
+| [Microchip](https://www.amazon.com/dp/B084KWNMM4?tag=makeradvisor-20&linkCode=ogi&th=1)  |  ? |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+
+
 
 [Possible Chassis or 3D print one instead](https://www.ebay.com/itm/253202993406?toolid=10019&customid=MakerAdvisorT)
 
