@@ -24,14 +24,6 @@ This is a necessary driver that will be installed on my computer. CP210x USB to 
 
 COM & LPT are the ports on that should be visible after the driver is installed, and the ESP32 is plugged into my computer. Then using Ardunio IDE we can start coding on the correct COM port. 
 
-
-TODO:
-```
-- what ports 
-- schematic of connections
-- go more in depth
-```
-
 ## schematic:
 
 <img width="755" height="706" alt="image" src="https://github.com/user-attachments/assets/c6994e56-10dd-40b7-8303-c70b3da19c70" />
