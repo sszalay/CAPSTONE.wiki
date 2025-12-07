@@ -12,7 +12,7 @@ List and describe each element that is involved with the network. Create a simpl
 
 ## software
 
-Research and list the software needed for the project.
+List and describe each piece of software that is involved. Create a simple schematic, and describe how the software elements are integrated. 
 
 ## tests
 
