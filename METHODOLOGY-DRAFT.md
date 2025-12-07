@@ -16,4 +16,3 @@ List and describe each piece of software that is involved. Create a simple schem
 
 ## tests
 
-Describe the steps that need to be done to complete the project.
