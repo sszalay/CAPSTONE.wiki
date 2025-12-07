@@ -16,8 +16,4 @@ List and describe each piece of software that is involved. Create a simple schem
 
 ## tests
 
-- find other similar projects
-- compare the different projects
-- see how the device performs
-- write here the findings
-- research potential additions in the future
+Describe the steps that need to be done to complete the project.
