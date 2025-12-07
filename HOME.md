@@ -16,6 +16,7 @@
 ## methodology:
 
 * [METHODOLOGY DRAFT](METHODOLOGY-DRAFT)
+* [METHODOLOGY](METHODOLOGY)
 
 ## progress reports:
 
