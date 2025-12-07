@@ -18,4 +18,5 @@ Connecting to the car is very simple as the ESP32 is hosting a web server. All t
 
 ## network design:
 
-<img width="513" height="643" alt="Untitled drawing (2)" src="https://github.com/user-attachments/assets/98028a6c-3c58-4d47-b19e-f7a32f3a8ad0" />
+<img width="1567" height="816" alt="Screenshot 2025-12-07 at 2 52 19 PM" src="https://github.com/user-attachments/assets/29d9e2c9-7257-4b37-a0a0-b31e369cded6" />
+
