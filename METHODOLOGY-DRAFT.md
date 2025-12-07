@@ -16,3 +16,4 @@ List and describe each piece of software that is involved. Create a simple schem
 
 ## tests
 
+List and describe the tests that will need to be performed during the development phase.
