@@ -4,7 +4,7 @@
 
 ## equipment
 
-Research and list equipment needed to build the project.
+Research and list equipment and their price needed to build the project, and describe what each part does.
 
 ## network design
 
