@@ -28,6 +28,10 @@ This will be soldered to the red wire from the battery pack. Which let us turn o
  
 #### 6. Jumper Wires
 
+These are simply wires that we can use to connect the bridge and the ESP32 together.
+
+#### 7. Breadboard
+
 
 
 ## shopping list:
