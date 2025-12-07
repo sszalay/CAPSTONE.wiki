@@ -1,23 +1,12 @@
 # progress report 4:
 
+For this progress report I compiled together, and described the steps for the tests that will be performed during the development phase of the project.
+
 ## tests:
 
-TODO:
-```
-- find other similar projects
-- compare the different projects
-- see how the device performs
-- write here the findings
-- research potential additions in the future
-```
 
-https://www.youtube.com/watch?v=nCUO8rNyQI8 
 
-https://www.youtube.com/watch?v=W6qm61QcYmw 
 
-https://esp32io.com/tutorials/esp32-controls-car-via-web
-
-https://randomnerdtutorials.com/esp32-wi-fi-car-robot-arduino/
 
 
 
