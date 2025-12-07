@@ -9,6 +9,7 @@ TODO:
 - videos
 - see how the device performs
 - write here the findings
+- research potential additions in the future
 ```
 
 https://www.youtube.com/watch?v=nCUO8rNyQI8 
