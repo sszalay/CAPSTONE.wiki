@@ -10,7 +10,7 @@ This is the IDE that will be used to write all of the code needed for this proje
 
 #### Websocket:
 
-[Description](PROGRESS REPORT 2)
+[Description](PROGRESS-REPORT-2)
 
 #### DIYables ESP32 WebServer:
 
