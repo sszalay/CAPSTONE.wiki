@@ -34,17 +34,13 @@ These are simply wires that we can use to connect the bridge and the ESP32 toget
 
 Here we are going to place the ESP32 on a mini breadboard or a small stripboard to build the circuit. 
 
-#### 8. Power Bank
+#### 8. Power Bank and AA Batteries
 
-?
+The power banks main role it to power the ESP32. While the AA batteries are powering the motors and motor driver (bridge). 
+ 
+#### 9. Soldering Iron
 
-#### 9. AA Batteries
-
-?
-
-#### 10. Soldering Iron
-
-?
+The soldering iron is going to be used to solder the ceramic capacitors, slider switch, and possibly a few other parts in the future.
 
 ## shopping list:
 
