@@ -30,9 +30,21 @@ This will be soldered to the red wire from the battery pack. Which let us turn o
 
 These are simply wires that we can use to connect the bridge and the ESP32 together.
 
-#### 7. Breadboard
+#### 7. Breadboard or Stripboard
 
-dsf
+Here we are going to place the ESP32 on a mini breadboard or a small stripboard to build the circuit. 
+
+#### 8. Power Bank
+
+?
+
+#### 9. AA Batteries
+
+?
+
+#### 10. Soldering Iron
+
+?
 
 ## shopping list:
 
