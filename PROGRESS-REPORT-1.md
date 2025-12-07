@@ -20,6 +20,11 @@ The bridge is a device that lets allows us to drive two DC motors simultaneously
 
 #### 4. Ceramic Capacitors
 
+These small ceramic capacitors will be place on both of the motors positive and negative terminals in order to smooth out any voltage spikes.
+
+#### 5. Slide Switch
+
+
  
 
 ## shopping list:
