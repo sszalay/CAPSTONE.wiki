@@ -4,6 +4,8 @@ For this progress report I compiled together, and described the steps for the te
 
 ## tests:
 
+***
+
 #### Hardware Tests
 ***
 
