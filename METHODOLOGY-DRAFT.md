@@ -16,4 +16,8 @@ Research and list the software needed for the project.
 
 ## tests
 
-Test and record the various equipment and software needed for the project to work
+- find other similar projects
+- compare the different projects
+- see how the device performs
+- write here the findings
+- research potential additions in the future
