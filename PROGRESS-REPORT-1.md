@@ -6,7 +6,17 @@ For this progress report I researched and compiled a list of the possible equipm
 
 ## equpiment:
 
-#### ESP32 Microchip:
+#### 1. ESP32 Microchip:
+
+The ESP32 is a key part for this project. It's main functions are going to be to host the web server, Websocket server. The web server is the actual webpage that the user will interface with to control the car. What Websocket allows us to do is it lets a web browser talk directly to a  web server in real-time. If we don't use Websocket then we will have to refresh the page anytime there is an update. 
+
+#### 2. Chassis, Wheels, Motors, etc
+
+This is a bundle of a few essential parts that are needed to build the car. The Chassis is the main body of the car which will hold everything together. Wheels and are going to be attached to the motors, which will work together to move the car around. There are also some other parts in this bundle such as a battery holder, which can be connected to the motors to power them.
+
+#### 3. Bridge
+
+ 
 
 ## shopping list:
 
