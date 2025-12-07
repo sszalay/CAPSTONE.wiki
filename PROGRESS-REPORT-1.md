@@ -24,8 +24,11 @@ These small ceramic capacitors will be place on both of the motors positive and 
 
 #### 5. Slide Switch
 
-
+This will be soldered to the red wire from the battery pack. Which let us turn on and off the power to the motors and motor driver (bridge).
  
+#### 6. Jumper Wires
+
+
 
 ## shopping list:
 
