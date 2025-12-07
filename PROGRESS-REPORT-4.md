@@ -15,7 +15,18 @@ This test is make sure that the ESP32 receives power and works as intended.
 
 ##### 2. Motor Driver
 
+This test is to confirm that the motor driver responds correctly to direct signals.
+
+* Send High and Low signals to the motor driver pins
+* Observe if the motors spin forward or backward
+
 ##### 3. Motor
+
+This test is to ensure that the wheels move correctly.
+
+* Activate each motor
+* Observe the wheels spinning
+* The wheels should spin smoothly without noise or stalling
 
 #### Network Tests
 
