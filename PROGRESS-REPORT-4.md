@@ -17,6 +17,8 @@ https://www.youtube.com/watch?v=W6qm61QcYmw
 
 https://esp32io.com/tutorials/esp32-controls-car-via-web
 
+https://randomnerdtutorials.com/esp32-wi-fi-car-robot-arduino/
+
 
 
 
