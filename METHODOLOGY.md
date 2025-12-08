@@ -91,11 +91,28 @@ COM & LPT are the ports on that should be visible after the driver is installed,
 * Choose four free GPIO pins on the ESP32 (ex: GPIO 16,17,18,19)
 * Then connect each to IN1, IN2, IN3, IN4 on the motor driver
 
+##### Power
+
+* Connect the AA battery holder to the motor driver VIN
+* Mount the power bank to the chassis and connect it to the ESP32
+
+##### Enable pins
+
+* On many L298N boards ENA/ENB pin jumpers enable motor channels
+* So in this instance remove two jumpers from ENA/ENB pins
+
 #### 3. Install libraries and Coding
 
-#### 4. Upload the ESP32 Code
+* First make sure to install Arduino IDE
+* Then once in Arduino IDE install the necessary libraries (DIYables ESP32 WebServer, and Websocket)
+* Then coding for the project can commence
+* Upload the ESP32 Code once finished
 
-#### 5. Power on
+#### 4. Power on
+
+* Make sure everything is powered on
+* Connect to the web server via the ESP32 IP on a PC or phone
+* Then run tests to make sure everything is working as intended
 
 ### tests:
 
