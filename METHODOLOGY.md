@@ -70,7 +70,17 @@ COM & LPT are the ports on that should be visible after the driver is installed,
 
 ### development:
 
-go!
+#### 1. Assemble the chassis and mount electronics
+
+* test
+
+#### 2. Wiring
+
+#### 3. Install libraries and Coding
+
+#### 4. Upload the ESP32 Code
+
+#### 5. Power on
 
 ### tests:
 
