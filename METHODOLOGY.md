@@ -22,6 +22,7 @@ Here is a list of the require items needed for this project.
 | [Soldering Iron](https://www.amazon.com/Soldering-Digital-Welding-Portable-Electric/dp/B08R3515SF?crid=28YGSV6EVA2B1&dib=eyJ2IjoiMSJ9.giHlOAetYdVQvZKz3hY_4k9YId78v-iuS2OonmeBhPznr2QfdMp9WA1qo-oc80Vc5jbv7arPeAOJSjIJOjh_Gh8raddDwJ14QiwkNRy2qlOmEiM1QN-xJC5tHj619mrr3Fbe-uVHBlhnbUEYXGmRgrJoMA6qvOWAtM8s3u7sdSZazelGbNeGZu9FexhdClpBFuw-UD9y426528RR8Aii73gY5PbFQIxQeZhePzsruYcoVPWVyIL1ODUGiBkAeXDqMHpI6K4tviBjchDw69p0zPCgRVTnAw73QJfEMXEL4Lo.wfRYJ6m6gfKxgYV2gHyX0Z3czTKJa_TSaQxAvZUgq0c&dib_tag=se&keywords=soldering%2Biron&qid=1763051250&sprefix=sold%2Caps%2C130&sr=8-8&th=1) | The soldering iron is going to be used to solder the ceramic capacitors, slider switch, and possibly a few other parts in the future. |
 
 ### network:
+***
 
 Each of these are elements of the project that affect the network design.
 
