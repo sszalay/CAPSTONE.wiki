@@ -63,6 +63,11 @@ This is a necessary driver that will be installed on my computer. CP210x USB to 
 
 COM & LPT are the ports on that should be visible after the driver is installed, and the ESP32 is plugged into my computer. Then using Ardunio IDE we can start coding on the correct COM port. 
 
+
+## steps:
+
+`What will you do: Describe what you will do and how will you do it.`
+
 ### tests:
 
 ***
@@ -168,8 +173,5 @@ This confirms that nothing goes wrong while driving the car.
 * Drive the car around continuously for a few minutes
 * Observe the car to see if anything goes wrong (overheating, errors, etc)
 
-## steps:
-
-`What will you do: Describe what you will do and how will you do it.`
 
 
