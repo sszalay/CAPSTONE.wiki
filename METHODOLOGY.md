@@ -6,6 +6,8 @@
 
 #### equipment:
 
+Here is a list of the require items needed for this project. 
+
 | Item  | Price  |
 |---|---|
 | [Microchip](https://www.amazon.com/dp/B084KWNMM4?tag=makeradvisor-20&linkCode=ogi&th=1)  |  $16 |
