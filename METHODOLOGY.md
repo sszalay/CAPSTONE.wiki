@@ -1,6 +1,6 @@
 # methodology
 
-## enviroment:
+## environment:
 
 Your environment: What machines it will run on, what applications, tools will be used
 
