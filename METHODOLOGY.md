@@ -23,8 +23,6 @@ Here is a list of the require items needed for this project.
 
 ### network:
 
-#### elements:
-
 Each of these are elements of the project that affect the network design.
 
 #### Web server on ESP32:
