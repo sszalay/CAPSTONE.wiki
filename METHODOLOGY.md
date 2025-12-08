@@ -72,9 +72,21 @@ COM & LPT are the ports on that should be visible after the driver is installed,
 
 #### 1. Assemble the chassis and mount electronics
 
-* test
+* Assemble the 2WD chassis, and all of the parts included in the bundle (motors, wheels, battery holder)
+* Mount the motor driver on the chassis in an accessible location. 
+* Mount the ESP32 in a secure spot.
 
 #### 2. Wiring
+
+##### Motor diver <--> Motors
+
+* Motor 1 wires -> OUT1, OUT2 on the motor driver
+* Motor 2 wires -> OUT3, OUT4 on the motor driver
+
+##### ESP32 <--> Motor driver control pins
+
+* Choose four free GPIO pins on the ESP32 (ex: GPIO 16,17,18,19)
+* Then connect each to IN1, IN2, IN3, IN4 on the motor driver
 
 #### 3. Install libraries and Coding
 
