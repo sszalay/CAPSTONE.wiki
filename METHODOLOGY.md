@@ -5,6 +5,7 @@
 `Your environment: What machines it will run on, what applications, tools will be used`
 
 ### equipment:
+***
 
 Here is a list of the require items needed for this project. 
 
@@ -43,6 +44,7 @@ Connecting to the car is very simple as the ESP32 is hosting a web server. All t
 <img width="400" height="775" alt="new" src="https://github.com/user-attachments/assets/5deed3f1-6800-45e3-ba32-5772a129d570" />
 
 ### software:
+***
 
 #### Arduino IDE:
 
@@ -69,6 +71,7 @@ COM & LPT are the ports on that should be visible after the driver is installed,
 <img width="755" height="706" alt="image" src="https://github.com/user-attachments/assets/2ffb7fd6-0c01-460a-83da-4e9df1a3491d" />
 
 ## steps:
+***
 
 `What will you do: Describe what you will do and how will you do it.`
 
