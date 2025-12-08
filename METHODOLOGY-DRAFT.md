@@ -14,10 +14,12 @@ List and describe each element that is involved with the network. Create a simpl
 
 List and describe each piece of software that is involved. Create a simple schematic, and describe how the software elements are integrated. 
 
+## steps
+
+List a simple step by step guide to build the project.
+
 ## tests
 
 List and describe the tests that will need to be performed during the development phase.
 
-## steps
 
-List a simple step by step guide to build the project.
