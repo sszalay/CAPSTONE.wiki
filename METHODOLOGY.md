@@ -23,12 +23,21 @@ Here is a list of the require items needed for this project.
 
 ### network:
 
-|   |   |
-|---|---|
-|   |   |
-|   |   |
-|   |   |
+#### elements:
 
+Each of these are elements of the project that affect the network design.
+
+#### Web server on ESP32:
+
+On the car is an ESP32 microchip which will be hosting both the web server, and Websocket. The web server itself is what the user will be interacting with to control the car to drive in any direction. 
+
+#### Websocket:
+
+Websocket is a tool we need to run along side the web server in order for smooth, convenient, and uninterrupted control. Websocket allows for real-time updates. For example, if the user drives forward the car will immediately go forward. Without Websocket the web server would need to refresh in order for this update to go through.
+
+#### Connecting to the Car:
+
+Connecting to the car is very simple as the ESP32 is hosting a web server. All that will need to be done to connect is to access the web server via is IP address in a browser. Which can be done both on a PC, or a mobile phone.
 
 
 
