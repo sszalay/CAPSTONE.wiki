@@ -39,7 +39,7 @@ Websocket is a tool we need to run along side the web server in order for smooth
 
 Connecting to the car is very simple as the ESP32 is hosting a web server. All that will need to be done to connect is to access the web server via is IP address in a browser. Which can be done both on a PC, or a mobile phone.
 
-#### network design:
+#### network diagram:
 
 <img width="400" height="775" alt="new" src="https://github.com/user-attachments/assets/5deed3f1-6800-45e3-ba32-5772a129d570" />
 
