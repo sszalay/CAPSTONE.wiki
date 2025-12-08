@@ -68,6 +68,10 @@ COM & LPT are the ports on that should be visible after the driver is installed,
 
 `What will you do: Describe what you will do and how will you do it.`
 
+### development:
+
+go!
+
 ### tests:
 
 ***
