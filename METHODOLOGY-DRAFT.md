@@ -4,7 +4,7 @@
 
 ## equipment
 
-Research and list equipment and their price needed to build the project, and describe what each part does.
+List equipment needed to build the project, and describe what each part does.
 
 ## network design
 
@@ -17,3 +17,7 @@ List and describe each piece of software that is involved. Create a simple schem
 ## tests
 
 List and describe the tests that will need to be performed during the development phase.
+
+## steps
+
+List a simple step by step guide to build the project.
