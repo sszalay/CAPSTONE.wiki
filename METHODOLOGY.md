@@ -4,7 +4,7 @@
 
 `Your environment: What machines it will run on, what applications, tools will be used`
 
-#### equipment:
+### equipment:
 
 Here is a list of the require items needed for this project. 
 
