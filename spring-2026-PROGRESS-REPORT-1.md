@@ -14,6 +14,36 @@ Here the ESP32 has it's on-board LED blinking on which means the test sketch is 
 
 <img width="504" height="378" alt="IMG_2620" src="https://github.com/user-attachments/assets/737fa31f-9a4d-47e6-b3b9-053a60ee6f57" />
 
+# code:
+
+This is the test script used. It turns the ESP32's on-board LED off and on every second.
+
+```
+/*********
+  Rui Santos
+  Complete project details at https://RandomNerdTutorials.com/vs-code-platformio-ide-esp32-esp8266-arduino/
+*********/
+
+#include <Arduino.h>
+
+#define LED 2
+
+void setup() {
+  // put your setup code here, to run once:
+  Serial.begin(115200);
+  pinMode(LED, OUTPUT);
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+  digitalWrite(LED, HIGH);
+  Serial.println("LED is on");
+  delay(1000);
+  digitalWrite(LED, LOW);
+  Serial.println("LED is off");
+  delay(1000);
+}
+```
 
 # resources:
 
