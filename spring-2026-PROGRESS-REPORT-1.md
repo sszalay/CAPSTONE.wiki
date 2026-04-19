@@ -2,4 +2,7 @@
 ***
 # progress report 1:
 
-![IMG_2620](https://github.com/user-attachments/assets/f30df437-b0f2-4ae5-9ba8-abf5a35e1d37)
+
+<img width="4032" height="3024" alt="IMG_2619" src="https://github.com/user-attachments/assets/e5f44acc-0751-4fc9-9cad-3691d44d9435" />
+
+<img width="4032" height="3024" alt="IMG_2620" src="https://github.com/user-attachments/assets/a0e26560-6b1c-4763-9a9a-b4b1fcf95ffc" />
