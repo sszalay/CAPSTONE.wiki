@@ -17,3 +17,4 @@ Here the ESP32 has it's on-board LED blinking on which means the test sketch is 
 
 # resources:
 
+Random Nerd Tutorials. “Installing ESP32 Board in Arduino IDE 2.0.” Random Nerd Tutorials, https://randomnerdtutorials.com/installing-esp32-arduino-ide-2-0/. 
