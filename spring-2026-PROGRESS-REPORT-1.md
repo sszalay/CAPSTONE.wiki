@@ -4,10 +4,10 @@
 
 In progress report one I installed *Arduino IDE*. Which is the program I will use to write and upload code to the ESP32. After istalling and configuring *Arduino IDE* I installed the *CP2102 driver* which allows my computer detect the COM ports on the ESP32. I had a little trouble with it at first because I am on a MAC. Then I uploaded a test sketch, which turns the on-board LED on an off. The test was successful, which means that my ESP32 works, and I can upload my project to it. 
 
-`This how the micro controller looks when I first plugged it into my computer. The red light indicates that it is on and working.`
+This how the micro controller looks when I first plugged it into my computer. The red light indicates that it is on and working.
 <img width="504" height="378" alt="IMG_2619" src="https://github.com/user-attachments/assets/d3e53a85-f476-470f-bb09-2e220733fb33" />
 
-`Here the ESP32 has it's on-board LED blinking on which means the test sketch is working as intended.`
+Here the ESP32 has it's on-board LED blinking on which means the test sketch is working as intended.
 <img width="504" height="378" alt="IMG_2620" src="https://github.com/user-attachments/assets/737fa31f-9a4d-47e6-b3b9-053a60ee6f57" />
 
 
