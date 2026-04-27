@@ -2,6 +2,8 @@
 
 # Iot Car
 
+<img width="2016" height="1512" alt="IMG_2629" src="https://github.com/user-attachments/assets/d27d3174-d9ca-47d1-a937-da9cb1259608" />
+
 ## about:
 * see [PROPOSAL 1](PROPOSAL-1) for information about the project details and objective.
 
