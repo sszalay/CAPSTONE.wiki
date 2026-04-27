@@ -3,6 +3,8 @@
 # Iot Car
 
 <img width="252" height="189" alt="IMG_2629" src="https://github.com/user-attachments/assets/d27d3174-d9ca-47d1-a937-da9cb1259608" />
+<img width="4032" height="3024" alt="IMG_2628" src="https://github.com/user-attachments/assets/65adee88-4515-4766-9de7-1b53daba7090" />
+
 <img width="252" height="189" alt="IMG_2627" src="https://github.com/user-attachments/assets/6382d4aa-ef49-4220-ada5-01824cdf6e76" />
 
 ## about:
